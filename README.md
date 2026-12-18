@@ -1,4 +1,6 @@
 # Open Source Video Recorder
+English · [Kurmancî](README.kmr.md)
+
 Video Recorder application that written in C++ with QT and OpenCV libraries
 
 ## Development & build:
@@ -6,7 +8,7 @@ Video Recorder application that written in C++ with QT and OpenCV libraries
 * Run "cmake" command in build folder: `cmake ..`
 * Run "make" command in build folder: `make`
 
-Then Run "VideoRecorder" applciation: `./VideoRecorder`
+Then Run "VideoRecorder" application: `./VideoRecorder`
 
 ### Troubleshooting:
 * In some cases(specially in Mac OS), you need to point out C++ compiler. It should be passing as parameter into "make" command:
